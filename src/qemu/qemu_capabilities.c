@@ -770,6 +770,7 @@ VIR_ENUM_IMPL(virQEMUCaps,
               "acpi-egm-memory", /* QEMU_CAPS_DEVICE_ACPI_EGM_MEMORY */
               "rme-guest", /* QEMU_CAPS_CCA_GUEST */
               "vfio-pci.ats", /* QEMU_CAPS_VFIO_PCI_ATS */
+              "arm-smmuv3", /* QEMU_CAPS_DEVICE_ARM_SMMUV3 */
     );
 
 
@@ -1484,6 +1485,7 @@ struct virQEMUCapsStringFlags virQEMUCapsObjectTypes[] = {
     { "uefi-vars-sysbus", QEMU_CAPS_DEVICE_UEFI_VARS },
     { "acpi-egm-memory", QEMU_CAPS_DEVICE_ACPI_EGM_MEMORY },
     { "rme-guest", QEMU_CAPS_CCA_GUEST },
+    { "arm-smmuv3", QEMU_CAPS_DEVICE_ARM_SMMUV3 },
 };
 
 
